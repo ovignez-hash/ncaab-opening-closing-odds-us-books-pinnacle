@@ -9,7 +9,7 @@ Caesars, BetRivers, theScore, Fanatics and Hard Rock, with Pinnacle, Bet365, Kal
 Moneyline, spread and total, plus Pinnacle's team totals: **the opening and the closing price, each with the time it
 was recorded**.
 
-→ **[Get the full archive](https://sportsdataolivier.gumroad.com/l/onwmss?utm_source=github&utm_medium=readme&utm_campaign=ncaab_us&utm_content=hero)** — 37,175 games, January 2020 to December 2026 · also on [Whop](https://whop.com/oliviersportsdata/ncaab-opening-closing-odds-8-us-books-pinnacle-2020-2026/?utm_source=github&utm_medium=readme&utm_campaign=ncaab_us&utm_content=whop_hero)
+→ **[Get the full archive on Whop](https://whop.com/oliviersportsdata/ncaab-opening-closing-odds-8-us-books-pinnacle-2020-2026/?utm_source=github&utm_medium=readme&utm_campaign=ncaab_us&utm_content=whop_hero)** — 37,175 games, January 2020 to December 2026 · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/onwmss?utm_source=github&utm_medium=readme&utm_campaign=ncaab_us&utm_content=hero)
 
 This sample is cut from the full file: the same 268 columns, the rows copied byte for byte, 28 of the 37,175 games.
 
@@ -167,10 +167,10 @@ printed PASS or FAIL, all but what the file cannot show (the prices left out whi
 | Files | 1 CSV + README | 1 CSV + README |
 
 Once a year, after the national final, the file adds the completed season. The rest of the 2026/27 season comes month
-by month with the [NCAAB US books monthly updates](https://sportsdataolivier.gumroad.com/l/epiyhh?utm_source=github&utm_medium=readme&utm_campaign=ncaab_us&utm_content=monthly): each month's games, same 268
+by month with the [NCAAB US books monthly updates](https://whop.com/oliviersportsdata/ncaab-opening-closing-odds-us-books-monthly-updates/?utm_source=github&utm_medium=readme&utm_campaign=ncaab_us&utm_content=whop_monthly) (also on [Gumroad](https://sportsdataolivier.gumroad.com/l/epiyhh?utm_source=github&utm_medium=readme&utm_campaign=ncaab_us&utm_content=monthly)): each month's games, same 268
 columns, ready to append.
 
-→ **[Get the full archive](https://sportsdataolivier.gumroad.com/l/onwmss?utm_source=github&utm_medium=readme&utm_campaign=ncaab_us&utm_content=footer)** · also on [Whop](https://whop.com/oliviersportsdata/ncaab-opening-closing-odds-8-us-books-pinnacle-2020-2026/?utm_source=github&utm_medium=readme&utm_campaign=ncaab_us&utm_content=whop_footer)
+→ **[Get the full archive on Whop](https://whop.com/oliviersportsdata/ncaab-opening-closing-odds-8-us-books-pinnacle-2020-2026/?utm_source=github&utm_medium=readme&utm_campaign=ncaab_us&utm_content=whop_footer)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/onwmss?utm_source=github&utm_medium=readme&utm_campaign=ncaab_us&utm_content=footer)
 
 ---
 
