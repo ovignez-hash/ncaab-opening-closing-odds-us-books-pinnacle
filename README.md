@@ -180,6 +180,8 @@ Sample: free to explore and evaluate.
 Full product: single commercial user. Use the data as you wish, including the models, predictions and products you sell.
 Redistribution and resale of the files, or of the raw data in another format, are not permitted.
 
+**This public sample is free. If you are evaluating a purchase, I can also prepare a short tailored sample once we have agreed on the scope and the price: up to 25 matches, either from a list of your choice or picked at random by me within the scope described in your message. Larger or multi-season custom extracts are paid services.**
+
 A question, an invoice or a custom extract: contact@oliviersportsdata.com
 
 ---
